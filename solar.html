@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 - 우주과학 홈페이지</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-topic="solar">
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header>
+    <div class="planet sun" aria-hidden="true"></div>
+    <h1>태양계</h1>
+    <p>태양과 여덟 행성을 만나 보세요</p>
+  </header>
+
+  <nav>
+    <a href="index.html">홈</a>
+    <a href="solar.html" aria-current="page">태양계</a>
+    <a href="solar3d.html">태양계 3D</a>
+    <a href="#terrestrial" data-tab="terrestrial">지구형 행성</a>
+    <a href="#jovian" data-tab="jovian">목성형 행성</a>
+    <a href="index.html#galaxy">별과 은하</a>
+    <a href="index.html#blackhole">블랙홀</a>
+    <a href="index.html#explore">우주 탐사</a>
+  </nav>
+
+  <div class="layout single">
+    <main>
+      <section>
+        <h2>☀️ 태양계란?</h2>
+        <p>태양계는 태양과 그 둘레를 도는 천체들의 모임입니다. 8개의 행성과 위성, 소행성, 혜성이 있습니다.</p>
+        <p>태양은 스스로 빛을 내는 별로, 태양계 전체 질량의 약 99.8%를 차지합니다.</p>
+      </section>
+
+      <section id="terrestrial" data-panel>
+        <h2>🪨 지구형 행성</h2>
+        <p>태양에 가까운 네 행성은 표면이 단단한 암석으로 되어 있습니다.</p>
+        <div class="planet-grid">
+          <article class="planet-card clickable" data-quiz-open="solar" tabindex="0" role="button" aria-haspopup="dialog">
+            <h3>수성</h3>
+            <p>가장 작고 태양에 가장 가까운 행성입니다.</p>
+            <p class="period">태양을 한 바퀴: 약 88일</p>
+            <p class="hint">📝 눌러서 태양계 문제 풀기</p>
+          </article>
+          <article class="planet-card clickable" data-quiz-open="venus" tabindex="0" role="button" aria-haspopup="dialog">
+            <h3>금성</h3>
+            <p>두꺼운 이산화탄소 대기 때문에 가장 뜨거운 행성입니다.</p>
+            <p class="period">태양을 한 바퀴: 약 225일</p>
+            <p class="hint">📝 눌러서 금성 문제 풀기</p>
+          </article>
+          <article class="planet-card clickable" data-quiz-open="earth" tabindex="0" role="button" aria-haspopup="dialog">
+            <h3>지구</h3>
+            <p>액체 상태의 물이 있고 생명체가 사는 것으로 알려진 유일한 행성입니다.</p>
+            <p class="period">태양을 한 바퀴: 약 365일</p>
+            <p class="hint">📝 눌러서 지구 문제 풀기</p>
+          </article>
+          <article class="planet-card clickable" data-quiz-open="mars" tabindex="0" role="button" aria-haspopup="dialog">
+            <h3>화성</h3>
+            <p>표면의 산화철(녹슨 철) 때문에 붉게 보입니다.</p>
+            <p class="period">태양을 한 바퀴: 약 687일</p>
+            <p class="hint">📝 눌러서 화성 문제 풀기</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="jovian" data-panel>
+        <h2>🪐 목성형 행성</h2>
+        <p>바깥쪽 네 행성은 크기가 크고, 지구처럼 딛고 설 단단한 표면이 없습니다.</p>
+        <div class="planet-grid">
+          <article class="planet-card clickable" data-quiz-open="jupiter" tabindex="0" role="button" aria-haspopup="dialog">
+            <h3>목성</h3>
+            <p>가장 큰 행성입니다. '대적점'이라는 거대한 폭풍이 있습니다.</p>
+            <p class="period">태양을 한 바퀴: 약 12년</p>
+            <p class="hint">📝 눌러서 목성 문제 풀기</p>
+          </article>
+          <article class="planet-card clickable" data-quiz-open="saturn" tabindex="0" role="button" aria-haspopup="dialog">
+            <h3>토성</h3>
+            <p>얼음과 암석 조각으로 이루어진 뚜렷한 고리가 있습니다.</p>
+            <p class="period">태양을 한 바퀴: 약 29년</p>
+            <p class="hint">📝 눌러서 토성 문제 풀기</p>
+          </article>
+          <article class="planet-card clickable" data-quiz-open="uranus" tabindex="0" role="button" aria-haspopup="dialog">
+            <h3>천왕성</h3>
+            <p>자전축이 약 98도 기울어, 옆으로 누운 채 돕니다.</p>
+            <p class="period">태양을 한 바퀴: 약 84년</p>
+            <p class="hint">📝 눌러서 천왕성 문제 풀기</p>
+          </article>
+          <article class="planet-card clickable" data-quiz-open="neptune" tabindex="0" role="button" aria-haspopup="dialog">
+            <h3>해왕성</h3>
+            <p>태양에서 가장 먼 행성으로, 매우 강한 바람이 붑니다.</p>
+            <p class="period">태양을 한 바퀴: 약 165년</p>
+            <p class="hint">📝 눌러서 해왕성 문제 풀기</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <dialog id="quiz-popup" aria-labelledby="quiz-title">
+    <div class="popup-head">
+      <h2 id="quiz-title">📝 태양계 문제</h2>
+      <button type="button" class="close" data-quiz-close aria-label="닫기">✕</button>
+    </div>
+    <div class="score">
+      <span id="score" aria-live="polite"></span>
+      <button type="button" id="reset">다시 풀기</button>
+    </div>
+    <div id="cards"></div>
+    <div class="slide-nav">
+      <button type="button" id="prev">← 이전</button>
+      <span id="page"></span>
+      <button type="button" id="next">다음 문제 →</button>
+    </div>
+  </dialog>
+
+  <footer>
+    <p>&copy; 2026 우주과학 홈페이지</p>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

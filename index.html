@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>우주과학 홈페이지</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header>
+    <div class="planet" aria-hidden="true"></div>
+    <h1>우주과학</h1>
+    <p>끝없는 우주의 비밀을 탐험해 보세요</p>
+  </header>
+
+  <nav>
+    <a href="solar.html">태양계</a>
+    <a href="solar3d.html">태양계 3D</a>
+    <a href="#galaxy">별과 은하</a>
+    <a href="#blackhole">블랙홀</a>
+    <a href="#explore">우주 탐사</a>
+    <a href="#quiz">문제 풀기</a>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <section id="solar">
+        <h2>🪐 태양계</h2>
+        <p>태양계는 태양과 그 둘레를 도는 천체들의 모임입니다. 8개의 행성과 위성, 소행성, 혜성이 있습니다.</p>
+        <a class="more" href="solar.html">태양계 자세히 보기 →</a>
+      </section>
+
+      <section id="galaxy">
+        <h2>✨ 별과 은하</h2>
+        <p>별은 중심부의 핵융합 반응으로 스스로 빛을 내는 천체입니다. 수많은 별과 가스, 먼지가 모여 은하를 이룹니다.</p>
+        <ul>
+          <li>태양이 속한 은하는 '우리은하'입니다.</li>
+          <li>우리은하에는 수천억 개의 별이 있는 것으로 추정됩니다.</li>
+        </ul>
+      </section>
+
+      <section id="blackhole">
+        <h2>🕳️ 블랙홀</h2>
+        <p>블랙홀은 중력이 아주 강해서 빛조차 빠져나오지 못하는 천체입니다.</p>
+        <ul>
+          <li>빠져나올 수 없게 되는 경계를 '사건의 지평선'이라고 합니다.</li>
+          <li>우리은하 중심에도 초대질량 블랙홀이 있습니다.</li>
+        </ul>
+      </section>
+
+      <section id="explore">
+        <h2>🚀 우주 탐사</h2>
+        <p>인류는 인공위성, 탐사선, 우주망원경으로 우주를 탐사하고 있습니다.</p>
+        <ul>
+          <li>1957년: 최초의 인공위성 스푸트니크 1호 발사</li>
+          <li>1969년: 아폴로 11호로 인류 최초 달 착륙</li>
+          <li>2022년: 한국형 발사체 누리호 2차 발사 성공</li>
+        </ul>
+      </section>
+    </main>
+
+    <aside id="quiz">
+      <h2>📝 우주 문제</h2>
+      <div class="score">
+        <span id="score" aria-live="polite"></span>
+        <button type="button" id="reset">다시 풀기</button>
+      </div>
+      <div id="cards"></div>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 우주과학 홈페이지</p>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
