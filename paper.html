@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>시험지 - 우주과학 홈페이지</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="paper-header">
+    <h1>우주과학 모의고사</h1>
+    <p id="paper-summary"></p>
+  </header>
+
+  <nav>
+    <a href="index.html">홈</a>
+    <a href="solar.html">태양계</a>
+    <a href="solar3d.html">태양계 3D</a>
+    <a href="paper.html" aria-current="page">시험지</a>
+    <a href="index.html#galaxy">별과 은하</a>
+    <a href="index.html#blackhole">블랙홀</a>
+    <a href="index.html#explore">우주 탐사</a>
+  </nav>
+
+  <div class="paper-layout">
+    <main>
+      <p id="paper-result" role="status"></p>
+      <ol id="paper"></ol>
+    </main>
+
+    <aside id="omr" aria-label="답안 표기란">
+      <h2>답안 표기란</h2>
+      <p class="exam-time">남은 시간 <strong id="paper-timer"></strong></p>
+      <div id="omr-rows"></div>
+      <button type="button" class="exam-main" id="paper-submit">답안 제출</button>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 우주과학 홈페이지</p>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+  <script src="paper.js"></script>
+</body>
+</html>

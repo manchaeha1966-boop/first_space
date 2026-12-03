@@ -19,6 +19,7 @@
     <a href="index.html">홈</a>
     <a href="solar.html" aria-current="page">태양계</a>
     <a href="solar3d.html">태양계 3D</a>
+    <a href="paper.html">시험지</a>
     <a href="#terrestrial" data-tab="terrestrial">지구형 행성</a>
     <a href="#jovian" data-tab="jovian">목성형 행성</a>
     <a href="index.html#galaxy">별과 은하</a>
@@ -38,11 +39,11 @@
         <h2>🪨 지구형 행성</h2>
         <p>태양에 가까운 네 행성은 표면이 단단한 암석으로 되어 있습니다.</p>
         <div class="planet-grid">
-          <article class="planet-card clickable" data-quiz-open="solar" tabindex="0" role="button" aria-haspopup="dialog">
+          <article class="planet-card clickable" data-exam-open tabindex="0" role="button" aria-controls="exam">
             <h3>수성</h3>
             <p>가장 작고 태양에 가장 가까운 행성입니다.</p>
             <p class="period">태양을 한 바퀴: 약 88일</p>
-            <p class="hint">📝 눌러서 태양계 문제 풀기</p>
+            <p class="hint">🖥️ 눌러서 CBT 모의고사 보기</p>
           </article>
           <article class="planet-card clickable" data-quiz-open="venus" tabindex="0" role="button" aria-haspopup="dialog">
             <h3>금성</h3>
@@ -97,6 +98,15 @@
       </section>
     </main>
 
+    <aside id="exam" aria-label="CBT 모의고사" hidden>
+      <div class="exam-head">
+        <h2>🖥️ CBT 모의고사</h2>
+        <button type="button" id="exam-close" aria-label="닫기">✕</button>
+      </div>
+      <p class="exam-time">남은 시간 <strong id="exam-timer"></strong></p>
+      <div id="exam-body"></div>
+    </aside>
+
   </div>
 
   <dialog id="quiz-popup" aria-labelledby="quiz-title">
@@ -122,5 +132,6 @@
 
   <script src="questions.js"></script>
   <script src="script.js"></script>
+  <script src="exam.js"></script>
 </body>
 </html>
